@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Odd one out</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<section id="menuView" class="view active">
+  <h1 class="brand">Odd One Out</h1>
+  <div class="menu-grid">
+    <button class="menu-card" data-level="elementary">
+      <div class="title">Elementary</div>
+      <div class="subtitle">4 emojis • find 1 odd</div>
+    </button>
+    <button class="menu-card" data-level="intermediate">
+      <div class="title">Intermediate</div>
+      <div class="subtitle">6 emojis • find 2 odds</div>
+    </button>
+  </div>
+</section>
+
+<section id="gameView" class="view">
+  <header class="game-top">
+    <div class="left">
+      <button id="backBtn" class="ghost">← Back</button>
+      <div class="level-badge" id="levelBadge">Level: —</div>
+    </div>
+    <div class="right">
+      <button id="bwBtn" class="ghost" aria-pressed="false">Black & White</button>
+    </div>
+  </header>
+
+  <h1 class="brand">Find the Odd One Out</h1>
+  <p id="task" class="task">Find the odd one and explain why it doesn’t belong.</p>
+
+  <section class="controls">
+    <button id="goBtn" class="primary">Go</button>
+    <button id="nextBtn" disabled>Next</button>
+  </section>
+
+  <main class="board-wrap">
+    <div id="board" class="board" role="group" aria-label="Odd one out board"></div>
+  </main>
+</section>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
